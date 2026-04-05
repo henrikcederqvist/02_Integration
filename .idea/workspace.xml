@@ -4,20 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5b3f9ae9-eb20-40fe-a7f8-20c1ca482618" name="Changes" comment="Project structure">
-      <change afterPath="$PROJECT_DIR$/src/dive/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/dive/event.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/integration/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/unit/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/unit/test_event.py" afterDir="false" />
+    <list default="true" id="5b3f9ae9-eb20-40fe-a7f8-20c1ca482618" name="Changes" comment="First unit test">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.venv/src/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/pytest.ini" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.venv/src/dive/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.venv/src/dive/event.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.venv/src/dive/member_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/dive/member_service.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.venv/tests/integration/test_event.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/integration/test_event.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.venv/tests/unit/test_event.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.venv/tests/unit/test_member_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/unit/test_member_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/dive/event.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/dive/event.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/unit/test_event.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/unit/test_event.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,12 +92,27 @@
       <option name="presentableId" value="LOCAL−00002" />
       <updated>1775380082639</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL−00003" summary="First unit test">
+      <option name="closed" value="true" />
+      <created>1775381784992</created>
+      <option name="number" value="LOCAL−00003" />
+      <option name="presentableId" value="LOCAL−00003" />
+      <updated>1775381784992</updated>
+    </task>
+    <task id="LOCAL−00004" summary="First unit test">
+      <option name="closed" value="true" />
+      <created>1775381797705</created>
+      <option name="number" value="LOCAL−00004" />
+      <option name="presentableId" value="LOCAL−00004" />
+      <updated>1775381797705</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Project structure" />
-    <option name="LAST_COMMIT_MESSAGE" value="Project structure" />
+    <MESSAGE value="First unit test" />
+    <option name="LAST_COMMIT_MESSAGE" value="First unit test" />
   </component>
 </project>
