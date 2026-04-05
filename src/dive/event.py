@@ -9,4 +9,6 @@ class Event:
     def register_participant(self, name):
         self.participants.append(name)
 
-#register_new_member
+    def register_new_member(self, name, ms):
+        self.register_participant(name)
+        ms.register_member(name)

@@ -4,9 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5b3f9ae9-eb20-40fe-a7f8-20c1ca482618" name="Changes" comment="First unit test">
+    <list default="true" id="5b3f9ae9-eb20-40fe-a7f8-20c1ca482618" name="Changes" comment="update">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/dive/event.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/dive/event.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/dive/member_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/dive/member_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/integration/test_event.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/integration/test_event.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tests/unit/test_event.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/unit/test_event.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -106,13 +108,21 @@
       <option name="presentableId" value="LOCAL−00004" />
       <updated>1775381797705</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL−00005" summary="update">
+      <option name="closed" value="true" />
+      <created>1775383220065</created>
+      <option name="number" value="LOCAL−00005" />
+      <option name="presentableId" value="LOCAL−00005" />
+      <updated>1775383220065</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Project structure" />
     <MESSAGE value="First unit test" />
-    <option name="LAST_COMMIT_MESSAGE" value="First unit test" />
+    <MESSAGE value="update" />
+    <option name="LAST_COMMIT_MESSAGE" value="update" />
   </component>
 </project>
