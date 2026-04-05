@@ -1,0 +1,2 @@
+
+#integrationstest: register_new_member
