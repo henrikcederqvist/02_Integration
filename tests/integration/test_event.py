@@ -1,11 +1,13 @@
-from enum import member
+
 
 from src.dive.event import Event
 from src.dive.member_service import MemberService
+import pytest
 
 
 #integrationstest: register_new_member
-
+@pytest.mark.integration
+@pytest.mark.example
 def test_register_new_member():
     event = Event()
     ms = MemberService()

@@ -17,12 +17,14 @@ def ducks():
 def event():
     return Event()
 
+@pytest.mark.unit
 def test_get_participants__empty(event):
 
     participants = event.get_participants()
 
     assert len(participants) == 0
 
+@pytest.mark.unit
 def test_get_participants__get_list(event, ducks):
     event.register_participant(ducks[0])
     event.register_participant(ducks[1])
@@ -35,6 +37,8 @@ def test_get_participants__get_list(event, ducks):
     assert ducks[0] in participants
     assert ducks[1] in participants
 
+@pytest.mark.unit
+@pytest.mark.example
 def test_register_participants(event):
     name = "Knatte"
 
@@ -42,6 +46,7 @@ def test_register_participants(event):
 
     assert name in event.get_participants()
 
+@pytest.mark.unit
 def test_register_new_member(event, mocker):
     ms = mocker.Mock(spec=MemberService)
     name = "Fnatte"
